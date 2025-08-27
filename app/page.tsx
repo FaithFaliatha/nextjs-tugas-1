@@ -1,103 +1,123 @@
-import Image from "next/image";
-
+// app/page.js
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+    <div className="font-sans bg-white text-gray-900">
+      {/* Navbar */}
+      <header className="w-full sticky top-0 bg-white shadow-sm z-50">
+        <div className="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+          <div className="flex items-center space-x-2">
+            <span className="font-bold text-xl text-violet-700">Nimbus</span>
+          </div>
+          <nav className="hidden md:flex space-x-6 text-sm font-medium">
+            <a href="#" className="hover:text-violet-700">Home</a>
+            <a href="#" className="hover:text-violet-700">Pages</a>
+            <a href="#" className="hover:text-violet-700">Portfolio</a>
+            <a href="#" className="hover:text-violet-700">About</a>
+          </nav>
+          <button className="bg-violet-500 hover:bg-violet-700 text-white px-4 py-2 rounded-xl text-sm font-medium">
+            Contact Me
+          </button>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
+      </header>
+
+      {/* Hero Section */}
+      <section className="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 px-6 py-20 items-center">
+        <div>
+          <h1 className="text-4xl md:text-5xl font-bold leading-tight">
+            Hi! I'm <span className="text-violet-500 ">Faith Faliatha Oktavio</span> <br />
+            <span className="text-gray-700">Web Designer</span>
+          </h1>
+          <p className="mt-6 text-gray-600">
+            “Passionate in Web Development, Business Analysis, and Web Design, I focus on building modern, user-friendly, and strategic digital solutions that bring real impact.”
+          </p>
+          <div className="mt-6 flex space-x-4">
+            <button className="bg-violet-500 hover:bg-violet-700 text-white px-6 py-3 rounded-xl font-medium">
+              Hire Me
+            </button>
+            <button className="border border-gray-300 px-6 py-3 rounded-xl font-medium hover:border-violet-500 hover:text-violet-500">
+              My CV
+            </button>
+          </div>
+        </div>
+        <div className="flex justify-center">
+          <img
+            src="./saya.svg.jpg"
+            alt="Profile"
+            className="rounded-2xl w-95 h-auto object-cover"
           />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+        </div>
+      </section>
+
+
+      {/* Hi There Section */}
+      <section className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 px-6 py-20 items-center">
+        <div className="relative">
+          <div className="bg-yellow-400 absolute top-0 left-0 w-60 h-60 rounded-full -z-10"></div>
+          <img src="./orang profesional.jpeg" alt="Hi There" className="w-200 mx-auto h-auto rounded-3xl" />
+        </div>
+        <div>
+          <h3 className="text-2xl font-semibold mb-4">Need Creative Design? I can Help You!</h3>
+          <p className="text-gray-600 mb-6">
+            I specialize in Web Development, Business Analysis, and Web Design, creating modern, efficient, and user-friendly solutions tailored to your needs.
+          </p>
+          <div className="flex space-x-4 text-gray-500">
+            <a href="#">🌐</a>
+            <a href="#">🐦</a>
+            <a href="#">📷</a>
+            <a href="#">💼</a>
+          </div>
+        </div>
+      </section>
+
+      {/* Skills Section */}
+      <section className="max-w-6xl mx-auto px-6 py-20">
+        <h3 className="text-2xl font-bold mb-6">What My Skills Include</h3>
+        <div className="space-y-6">
+          {[
+            { skill: "Web Developmen", value: "90%" },
+            { skill: "Bussiness Analist", value: "80%" },
+            { skill: "Web Design", value: "85%" },
+
+          ].map((item, i) => (
+            <div key={i}>
+              <div className="flex justify-between text-sm font-medium mb-1">
+                <span>{item.skill}</span>
+                <span>{item.value}</span>
+              </div>
+              <div className="w-full bg-gray-200 rounded-full h-3">
+                <div
+                  className="bg-violet-500 h-3 rounded-full"
+                  style={{ width: item.value }}
+                ></div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Services Section */}
+      <section className="max-w-6xl mx-auto px-6 py-20 grid md:grid-cols-3 gap-8">
+        {[
+          "Web Developer",
+          "Bussiness Analist",
+          "Web Design",
+        ].map((service, i) => (
+          <div
+            key={i}
+            className="shadow-lg p-6 rounded-2xl hover:shadow-xl transition text-center"
+          >
+            <div className="text-4xl mb-4">
+              
+              <img src="./iconfigma.svg"
+              alt="iconfigma"
+              className="flex flex-col items-center container mx-auto w-10"
+              />
+              
+            </div>
+            <h4 className="font-semibold">{service}</h4>
+          </div>
+        ))}
+</section>
     </div>
   );
 }
